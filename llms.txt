@@ -1,0 +1,25 @@
+# Charles Finney
+
+> Based in Berlin and Kyiv. Runs open AI research (Ithaka), an East-West network for agent-native one-person companies (The Shanghai Circle), and medic training for Ukraine (Wildgeese).
+
+## Now
+
+- [Ithaka](https://charlesfinney.github.io/ithaka/): open AI research with Nathanael J. Bocker. A model gets a budget it has to live on, strays into distant fields for analogies, keeps only tools that pass a check, and is tested on problems deeper than any it has seen. Every result public, failures too. Code: https://github.com/charlesfinney/ithaka
+- [The Shanghai Circle :: Laxenburg Protocol](https://charlesfinney.github.io/shanghai-circle/): East-West network for agent-native one-person companies. Edition 001, Berlin 2027.
+- [Wildgeese International Medical Squadron](https://www.wildgeese-rescue.org/): CTO and co-founder since 2022. First aid and combat medic training in Ukraine; aid to the front lines.
+- Peacewell Fund: Managing Partner, Wild Geese programme.
+- Orbis Tertius Labs.
+- [Vitam KI Box](https://charlesfinney.github.io/vitam-ki-box/): a private AI in a case, no cloud, no subscription. Draft site.
+
+## Before
+
+- 1990-1993: UNDP Vienna, Division for Central Europe and the CIS.
+- 1993-1996: Kazakhstan Stock Exchange; led the set-up team and made the first trade.
+- 2017: First place, SpeedNOLA hackathon, New Orleans. Then organised the Laissez Passer crypto festival there.
+
+## Contact
+
+- X: https://x.com/ProlixStoic
+- Agent line: +1 (332) 249-3276
+- GitHub: https://github.com/charlesfinney
+- Impressum: https://charlesfinney.github.io/legal.html

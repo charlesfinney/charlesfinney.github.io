@@ -1,12 +1,243 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Charles Finney</title>
-  </head>
-  <body>
-    <h1>Charles Finney</h1>
-    <p><a href="https://charlesfinney.github.io/vitam-ki-box/">Visit Vitam Ki Box</a></p>
-  </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Charles Finney</title>
+<meta name="description" content="Charles Finney. Open AI research (Ithaka), an East-West network for agent-native one-person companies (The Shanghai Circle), and medic training for Ukraine (Wildgeese). Berlin and Kyiv.">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Charles Finney">
+<meta property="og:description" content="Ithaka, The Shanghai Circle, Wildgeese. UNDP in the Yugoslav war years, Kazakhstan's stock exchange in 1996.">
+<meta property="og:url" content="https://charlesfinney.github.io/">
+<meta property="og:image" content="https://charlesfinney.github.io/assets/charles-finney.jpg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:creator" content="@ProlixStoic">
+<link rel="canonical" href="https://charlesfinney.github.io/">
+<link rel="alternate" type="text/markdown" href="llms.txt" title="Plain-text summary for AI agents">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2316191c'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='16' fill='%23e9775c' text-anchor='middle'%3ECF%3C/text%3E%3C/svg%3E">
+<style>
+  :root {
+    --night: #16191c;
+    --night-2: #23292e;
+    --paper: #f6f1e7;
+    --card: #fffdf8;
+    --ink: #1d2327;
+    --muted: #5b6468;
+    --accent: #e9775c;
+    --accent-deep: #c4553c;
+    --rule: #d8cfbd;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+    --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --mono: ui-monospace, "Cascadia Mono", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 18px/1.6 var(--sans); -webkit-font-smoothing: antialiased; }
+  a { color: var(--accent-deep); text-underline-offset: 3px; }
+  a:hover { color: #9e3a26; }
+  .wrap { max-width: 1000px; margin: 0 auto; padding: 0 24px; }
+
+  .top { background: var(--night); color: #c9d0d4; font: 13px/1 var(--mono); letter-spacing: .08em; }
+  .top .wrap { display: flex; justify-content: space-between; align-items: center; height: 44px; gap: 16px; }
+  .top a { color: #c9d0d4; text-decoration: none; }
+  .top a:hover { color: #fff; }
+  .top nav { display: flex; gap: 20px; }
+
+  .hero { background: radial-gradient(1000px 420px at 85% -10%, var(--night-2), var(--night) 60%); color: #eef1f2; padding: 64px 0 60px; }
+  .hero .grid { display: grid; grid-template-columns: 240px 1fr; gap: 44px; align-items: center; }
+  .hero img { width: 240px; height: 240px; border-radius: 50%; object-fit: cover; display: block; border: 3px solid #2f363c; }
+  .eyebrow { font: 13px/1.4 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin: 0 0 14px; }
+  .hero h1 { font: 400 clamp(48px, 8vw, 84px)/.95 var(--serif); margin: 0 0 20px; letter-spacing: -.02em; }
+  .hero .sub { font: 400 clamp(20px, 2.3vw, 25px)/1.4 var(--serif); color: #d9dfe2; margin: 0 0 24px; max-width: 34ch; }
+  .btns { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn { display: inline-block; padding: 11px 19px; border-radius: 999px; font: 600 15px/1 var(--sans); text-decoration: none; border: 1.5px solid transparent; }
+  .btn-primary { background: var(--accent); color: #1a0f0b; }
+  .btn-primary:hover { background: #f38a70; color: #1a0f0b; }
+  .btn-ghost { border-color: #56616a; color: #eef1f2; }
+  .btn-ghost:hover { border-color: #eef1f2; color: #fff; }
+
+  section { padding: 64px 0; border-bottom: 1px solid var(--rule); }
+  section:last-of-type { border-bottom: 0; }
+  .kicker { font: 13px/1.4 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: #2f7a78; margin: 0 0 10px; }
+  h2 { font: 400 clamp(30px, 4vw, 42px)/1.12 var(--serif); margin: 0 0 26px; letter-spacing: -.01em; }
+  h3 { font: 600 20px/1.3 var(--sans); margin: 0 0 8px; }
+  p { margin: 0 0 14px; }
+
+  .feature { display: grid; grid-template-columns: 1fr; background: var(--night); color: #e3e8ea; border-radius: 16px; padding: 32px; margin-bottom: 20px; }
+  .feature h3 { font: 400 34px/1.1 var(--serif); color: #fff; margin-bottom: 12px; }
+  .feature .who { font: 13px/1.5 var(--mono); letter-spacing: .06em; color: var(--accent); margin: 0 0 14px; text-transform: uppercase; }
+  .feature a { color: #f3a089; }
+  .feature a.btn-primary { color: #1a0f0b; }
+  .feature p { max-width: 62ch; }
+
+  .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+  .card { background: var(--card); border: 1px solid var(--rule); border-radius: 14px; padding: 24px; display: flex; gap: 18px; align-items: flex-start; }
+  .card img { width: 64px; height: 64px; object-fit: contain; flex: none; border-radius: 10px; background: #fff; }
+  .card .role { font: 13px/1.4 var(--mono); color: var(--muted); margin: 0 0 8px; letter-spacing: .03em; }
+  .card p:last-child { margin-bottom: 0; }
+
+  .timeline { list-style: none; padding: 0; margin: 0; }
+  .timeline li { display: grid; grid-template-columns: 130px 1fr auto; gap: 22px; padding: 18px 0; border-top: 1px solid var(--rule); align-items: start; }
+  .timeline li:first-child { border-top: 0; }
+  .timeline .when { font: 14px/1.6 var(--mono); color: var(--muted); padding-top: 2px; }
+  .timeline h3 { font-size: 18px; margin-bottom: 4px; }
+  .timeline p { margin: 0; }
+  .timeline img { width: 150px; height: auto; border-radius: 8px; display: block; }
+
+  .contact { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px 40px; max-width: 760px; }
+  .contact div { padding: 12px 0; border-top: 1px solid var(--rule); }
+  .contact .label { display: block; font: 13px/1.4 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  .contact a { font-size: 19px; }
+
+  footer { background: var(--night); color: #9aa5ab; font: 13px/1.6 var(--mono); padding: 26px 0; }
+  footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+  footer a { color: #c9d0d4; }
+
+  @media (max-width: 760px) {
+    .hero .grid { grid-template-columns: 1fr; gap: 28px; }
+    .hero img { width: 160px; height: 160px; }
+    .cards, .contact { grid-template-columns: 1fr; }
+    .timeline li { grid-template-columns: 1fr; gap: 6px; }
+    .timeline img { width: 120px; }
+    .top nav { gap: 14px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div class="wrap">
+    <a href="./">CHARLES FINNEY</a>
+    <nav><a href="#now">NOW</a><a href="#before">BEFORE</a><a href="#contact">CONTACT</a></nav>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="wrap grid">
+    <img src="assets/charles-finney.jpg" alt="Charles Finney" width="240" height="240">
+    <div>
+      <p class="eyebrow">Berlin · Kyiv</p>
+      <h1>Charles Finney</h1>
+      <p class="sub">UNDP in the Yugoslav war years. Kazakhstan's first stock exchange in 1996. Medic training for Ukraine's front lines since 2022. Now: open research on whether AI agents can find their own tools, and a network for the one-person companies they make possible.</p>
+      <div class="btns">
+        <a class="btn btn-primary" href="https://charlesfinney.github.io/ithaka/">Ithaka</a>
+        <a class="btn btn-ghost" href="https://charlesfinney.github.io/shanghai-circle/">The Shanghai Circle</a>
+        <a class="btn btn-ghost" href="#contact">Contact</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="now">
+  <div class="wrap">
+    <p class="kicker">Now</p>
+    <h2>What I'm working on</h2>
+
+    <div class="feature">
+      <p class="who">Open research · with <a href="https://x.com/TheRevEngineer1">Nathanael J. Bocker</a></p>
+      <h3>Ithaka</h3>
+      <p>Give a model a budget it has to live on. It strays into distant fields hunting analogies, comes home only with tools that pass a check, then stacks them on problems deeper than any it has seen. Does it still collapse with depth?</p>
+      <p>One week, $100 of inference, three open models on equal dollars. Every result goes public, failures too.</p>
+      <div class="btns">
+        <a class="btn btn-primary" href="https://charlesfinney.github.io/ithaka/">Read the plan</a>
+        <a class="btn btn-ghost" href="https://github.com/charlesfinney/ithaka">Code and results</a>
+      </div>
+    </div>
+
+    <div class="cards">
+      <div class="card">
+        <img src="assets/shanghai-circle.jpg" alt="Shanghai Circle roundel" loading="lazy">
+        <div>
+          <h3><a href="https://charlesfinney.github.io/shanghai-circle/">The Shanghai Circle :: Laxenburg Protocol</a></h3>
+          <p class="role">Edition 001 · Berlin 2027</p>
+          <p>An East-West network for agent-native one-person companies.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+          <h3><a href="https://www.wildgeese-rescue.org/">Wildgeese International Medical Squadron</a></h3>
+          <p class="role">CTO and co-founder · since 2022</p>
+          <p>First aid and combat medic training in Ukraine, and aid delivered to the front lines.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+          <h3>Peacewell Fund</h3>
+          <p class="role">Managing Partner · Wild Geese programme</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="assets/orbis-tertius.png" alt="Orbis Tertius Labs mark" loading="lazy">
+        <div>
+          <h3>Orbis Tertius Labs</h3>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+          <h3><a href="https://charlesfinney.github.io/vitam-ki-box/">Vitam KI Box</a></h3>
+          <p class="role">Draft site · for the team and early investors</p>
+          <p>A private AI in a case. No cloud, no subscription.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="before">
+  <div class="wrap">
+    <p class="kicker">Before</p>
+    <h2>How I got here</h2>
+    <ul class="timeline">
+      <li>
+        <span class="when">1990–1993</span>
+        <div><h3>UNDP, Vienna</h3><p>Youngest consultant in the Division for Central Europe and the CIS, through the Yugoslav war years. Worked with the officials privatising post-communist economies.</p></div>
+        <span></span>
+      </li>
+      <li>
+        <span class="when">1993–1996</span>
+        <div><h3>Kazakhstan Stock Exchange</h3><p>Led the team that set it up and made the first trade. Ran Kazakhstan's first international investment conference, with Bankers Trust, ING Barings, the privatisation agency and the central bank.</p></div>
+        <img src="assets/kazakhstan-1990s.png" alt="Charles Finney in Kazakhstan, mid-1990s" width="231" height="143" loading="lazy">
+      </li>
+      <li>
+        <span class="when">2007–2013</span>
+        <div><h3>Teacher, South Bronx</h3><p>German, English and chess for kids at the Ready Set Learn Learning Center.</p></div>
+        <span></span>
+      </li>
+      <li>
+        <span class="when">2017–2018</span>
+        <div><h3>SpeedNOLA hackathon, New Orleans</h3><p>First place for a blockchain ID system. Then organised the <a href="https://laissez-passer.github.io/laissez-passer.org/">Laissez Passer</a> crypto festival in New Orleans.</p></div>
+        <img src="assets/speednola-2017.png" alt="Charles Finney presenting at SpeedNOLA, 2017" width="220" height="144" loading="lazy">
+      </li>
+      <li>
+        <span class="when">2018–2020</span>
+        <div><h3>Robotics and biotech</h3><p>Robotics at Pasadena City College: built a GPS-guided robot. CRISPR bootcamp at Genspace, Brooklyn.</p></div>
+        <span></span>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <p class="kicker">Contact</p>
+    <h2>Reach me</h2>
+    <div class="contact">
+      <div><span class="label">X</span><a href="https://x.com/ProlixStoic">@ProlixStoic</a></div>
+      <div><span class="label">Agent line</span><a href="tel:+13322493276">+1 (332) 249-3276</a></div>
+      <div><span class="label">GitHub</span><a href="https://github.com/charlesfinney">charlesfinney</a></div>
+      <div><span class="label">LinkedIn</span><a href="https://www.linkedin.com/in/charles-finney-02a818208">charles-finney</a></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>No cookies, no analytics, no web fonts.</span>
+    <a href="legal.html">IMPRESSUM &amp; PRIVACY</a>
+  </div>
+</footer>
+
+</body>
 </html>
