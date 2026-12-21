@@ -1,0 +1,6 @@
+# Open to all crawlers. Draft pages opt out with their own noindex tag,
+# which crawlers must be able to read, so do not block them here.
+User-agent: *
+Disallow:
+
+Sitemap: https://charlesfinney.github.io/sitemap.xml
