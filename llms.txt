@@ -9,7 +9,7 @@
 - [Wildgeese International Medical Squadron](https://www.wildgeese-rescue.org/): CTO and co-founder since 2022. First aid and combat medic training in Ukraine; aid to the front lines.
 - Peacewell Fund: Managing Partner, Wild Geese programme.
 - Orbis Tertius Labs.
-- [Vitam KI Box](https://charlesfinney.github.io/vitam-ki-box/): a private AI in a case, no cloud, no subscription. Draft site.
+- [Vita AI Concierge](https://charlesfinney.github.io/vitam-ki-box/): a private AI in a case, no cloud, no subscription. Draft site.
 
 ## Before
 
