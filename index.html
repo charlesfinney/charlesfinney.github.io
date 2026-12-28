@@ -116,6 +116,7 @@
   .milestone p { max-width: 62ch; }
   .milestone p:last-child { margin-bottom: 0; }
   .milestone img { width: 100%; height: auto; border-radius: 12px; display: block; }
+  .milestone .media { display: grid; gap: 16px; }
   .milestone figure { margin: 0; }
   .milestone figcaption { font: 13px/1.5 var(--mono); color: var(--muted); margin-top: 10px; }
   .video { position: relative; display: block; max-width: 420px; }
@@ -247,9 +248,18 @@
       <div>
         <p class="when">2017 · New Orleans</p>
         <h3>First place, SpeedNOLA hackathon</h3>
-        <p>We won with an identity system on Ethereum. I then organised <a href="https://laissez-passer.github.io/laissez-passer.org/">Laissez Passer</a>, a festival of crypto, art and research, in New Orleans in May 2018.</p>
+        <p>We won with Laissez Passer, a self-sovereign identity system on Ethereum. <a href="https://youtu.be/5BzJRDft5RA">Watch the hackathon video</a>.</p>
+        <p>I then organised a festival of crypto, art and research <a href="https://laissez-passer.github.io/laissez-passer.org/">under the same name</a>, in New Orleans in May 2018.</p>
       </div>
-      <img src="assets/speednola-first-prize.jpg" alt="Charles Finney, right, with two others at the SpeedNOLA hackathon" width="900" height="675" loading="lazy">
+      <div class="media">
+        <figure>
+          <a class="video" href="https://youtu.be/5BzJRDft5RA" aria-label="Watch on YouTube: SpeedNOLA hackathon winner, 2017">
+            <img src="assets/speednola-video.jpg" alt="Charles Finney, left, presenting at the SpeedNOLA hackathon with a colleague" width="960" height="540" loading="lazy">
+          </a>
+          <figcaption>SpeedNOLA hackathon, 2017. Opens YouTube.</figcaption>
+        </figure>
+        <img src="assets/speednola-first-prize.jpg" alt="Charles Finney, right, with two others at the SpeedNOLA hackathon" width="900" height="675" loading="lazy">
+      </div>
     </article>
 
     <article class="milestone" id="stock-exchange">

@@ -18,7 +18,7 @@
 - 2007-2013: Teacher, Ready Set Learn Learning Center, South Bronx.
 - 2013-2014: Founder, Averroes Foundation, New York; recycled computers as digital libraries.
 - 2015: Organiser, Bitfilm Festival, Saigon.
-- 2017: First place, SpeedNOLA hackathon, New Orleans. Then organised the Laissez Passer crypto festival there.
+- 2017: First place, SpeedNOLA hackathon, New Orleans, for Laissez Passer, a self-sovereign identity system on Ethereum; video: https://youtu.be/5BzJRDft5RA. Then organised the Laissez Passer crypto festival there.
 
 ## Contact
 
