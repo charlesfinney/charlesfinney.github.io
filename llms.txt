@@ -5,7 +5,7 @@
 ## Now
 
 - [Ithaka](https://charlesfinney.github.io/ithaka/): open AI research with Nathanael J. Bocker. A model gets a budget it has to live on, strays into distant fields for analogies, keeps only tools that pass a check, and is tested on problems deeper than any it has seen. Every result public, failures too. Code: https://github.com/charlesfinney/ithaka
-- [Analogies: Approaching the Monad](https://charlesfinney.github.io/analogies/): open research with Nathanael J. Bocker. Tests whether the way a person moves between ideas leaves a signature, called a geometric soulprint. Checked on simulated people only so far. Code: https://github.com/charlesfinney/analogies
+- [Old Saws, New Proofs](https://charlesfinney.github.io/old-saws-new-proofs/): open research with Nathanael J. Bocker. Tests whether the way a person moves between ideas leaves a signature, called a geometric soulprint. Checked on simulated people only so far. Code: https://github.com/charlesfinney/old-saws-new-proofs
 - [The Shanghai Circle](https://charlesfinney.github.io/shanghai-circle/): a think tank and platform for the agentic economy; connects one-person companies in China, DUNAs in America and small firms in Europe. First gathering, Berlin 2027: https://charlesfinney.github.io/shanghai-circle/berlin/
 - [Wildgeese International Medical Squadron](https://www.wildgeese-rescue.org/): CTO and co-founder since 2022. First aid and combat medic training in Ukraine; aid to the front lines. Video: https://youtu.be/oaAVu36te2c
 - Peacewell Fund: Managing Partner, Wild Geese programme.
