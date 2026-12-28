@@ -99,13 +99,22 @@
   .card .slogan { font-style: italic; color: #1c3f1b; }
   .card p:last-child { margin-bottom: 0; }
 
-  .timeline { list-style: none; padding: 0; margin: 0; }
-  .timeline li { display: grid; grid-template-columns: 130px 1fr auto; gap: 22px; padding: 18px 0; border-top: 1px solid var(--rule); align-items: start; }
-  .timeline li:first-child { border-top: 0; }
-  .timeline .when { font: 14px/1.6 var(--mono); color: var(--muted); padding-top: 2px; }
-  .timeline h3 { font-size: 18px; margin-bottom: 4px; }
-  .timeline p { margin: 0; }
-  .timeline img { width: 150px; height: auto; border-radius: 8px; display: block; }
+  .timeline { list-style: none; padding: 0; margin: 28px 0 0; }
+  .timeline li { display: grid; grid-template-columns: 110px 60px 1fr; gap: 26px; padding-bottom: 30px; position: relative; align-items: center; }
+  .timeline li:last-child { padding-bottom: 0; }
+  .timeline li:not(:last-child)::before { content: ""; position: absolute; left: 165px; top: 50%; height: 100%; width: 2px; background: var(--rule); }
+  .timeline .when { font: 14px/1.6 var(--mono); color: var(--muted); text-align: right; }
+  .timeline .mark { position: relative; width: 60px; height: 60px; border-radius: 50%; background: var(--card); border: 2px solid var(--rule); display: grid; place-items: center; overflow: hidden; }
+  .timeline .mark svg { width: 32px; height: 32px; fill: none; stroke: #2f7a78; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .timeline .mark svg .fill { fill: currentColor; }
+  .timeline .mark img { width: 48px; height: 48px; object-fit: contain; display: block; }
+  .timeline .turning-point .mark { background: var(--night); border-color: var(--night); color: var(--accent); }
+  .timeline .turning-point .mark:has(img) { background: #fff; }
+  .timeline .turning-point .mark svg { stroke: var(--accent); }
+  .timeline h3 { font-size: 18px; margin: 0; }
+  .timeline .turning-point h3 { font: 400 23px/1.25 var(--serif); }
+  .timeline p { margin: 4px 0 0; max-width: 62ch; }
+  .note { color: var(--muted); }
 
   .milestone { display: grid; grid-template-columns: 1fr 320px; gap: 36px; padding: 36px 0; border-top: 1px solid var(--rule); align-items: center; }
   .milestone:first-of-type { border-top: 0; padding-top: 0; }
@@ -152,10 +161,14 @@
     .cards, .contact, .milestone, .film { grid-template-columns: 1fr; }
     .milestone, .film { gap: 20px; }
     .milestone img { max-width: 420px; }
-    .timeline li { grid-template-columns: 1fr; gap: 6px; }
-    .timeline img { width: 120px; }
+    .timeline li { grid-template-columns: 60px 1fr; gap: 0 18px; }
+    .timeline li:not(:last-child)::before { left: 29px; }
+    .timeline li:not(:last-child)::before { top: 30px; }
+    .timeline .mark { grid-row: 1 / 3; align-self: start; }
+    .timeline .when { grid-column: 2; grid-row: 1; align-self: end; text-align: left; }
+    .timeline li > div { grid-column: 2; grid-row: 2; align-self: start; }
     .top .wrap { height: auto; padding-top: 14px; padding-bottom: 14px; flex-wrap: wrap; gap: 10px 16px; }
-    .top nav { gap: 14px; }
+    .top nav { gap: 10px 14px; flex-wrap: wrap; }
   }
 </style>
 </head>
@@ -164,7 +177,7 @@
 <div class="top">
   <div class="wrap">
     <a href="./">CHARLES FINNEY</a>
-    <nav><a href="#now">NOW</a><a href="#milestones">MILESTONES</a><a href="#film">FILM</a><a href="#before">BEFORE</a><a href="#contact">CONTACT</a></nav>
+    <nav><a href="#now">NOW</a><a href="#milestones">MILESTONES</a><a href="#film">FILM</a><a href="#timeline">TIMELINE</a><a href="#contact">CONTACT</a></nav>
   </div>
 </div>
 
@@ -344,37 +357,78 @@
   </div>
 </section>
 
-<section id="before">
+<section id="timeline">
   <div class="wrap">
-    <p class="kicker">Before</p>
-    <h2>Between the milestones</h2>
-    <ul class="timeline">
+    <p class="kicker">Timeline</p>
+    <h2>From 1980 to now</h2>
+    <p class="note">Linked entries are the five turning points told above.</p>
+    <ol class="timeline">
+      <li>
+        <span class="when">1980–1984</span>
+        <span class="mark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 11l9-6 9 6M7 18l9-6 9 6M7 25l9-6 9 6"/></svg></span>
+        <div><h3>Missouri Military Academy</h3><p>Boarding school in Mexico, Missouri, with US Army JROTC training.</p></div>
+      </li>
       <li>
         <span class="when">1986–1996</span>
+        <span class="mark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 13l13-6 13 6-13 6zM9 16v6c4 3 10 3 14 0v-6M29 13v8"/></svg></span>
         <div><h3>Economics, Cambridge and Vienna</h3><p>Economics and philosophy at Cambridge, then economics at the University of Vienna.</p></div>
-        <span></span>
+      </li>
+      <li>
+        <span class="when">1987–1990</span>
+        <span class="mark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M12 4h8M14 4v8L6.500 25a2 2 0 0 0 2 3h15a2 2 0 0 0 2-3L18 12V4M10 20h12"/></svg></span>
+        <div><h3>Amex, Vienna</h3><p>Import and export of medical technology and lab equipment across Central and Eastern Europe.</p></div>
+      </li>
+      <li class="turning-point">
+        <span class="when">1990–1993</span>
+        <span class="mark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 23h26M8 9v17M24 9v17M3 17c3-1 5-4 5-8 2 9 14 9 16 0 0 4 2 7 5 8M13 15v8M19 15v8"/></svg></span>
+        <div><h3><a href="#undp">UNDP, Vienna</a></h3></div>
+      </li>
+      <li class="turning-point">
+        <span class="when">1993–1996</span>
+        <span class="mark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 12v14M16 8v14M24 4v14"/><path class="fill" d="M5.500 15h5v8h-5zM13.500 11h5v8h-5zM21.500 7h5v8h-5z"/></svg></span>
+        <div><h3><a href="#stock-exchange">Central Asian Stock Exchange, Almaty</a></h3></div>
       </li>
       <li>
         <span class="when">2007–2013</span>
+        <span class="mark"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="9" r="4"/><path d="M11.500 14h9M14 14c0 5-1 7-4 10h12c-3-3-4-5-4-10M8 28h16v-4H8z"/></svg></span>
         <div><h3>Teacher, South Bronx</h3><p>German, English and chess for kids at the Ready Set Learn Learning Center.</p></div>
-        <span></span>
       </li>
       <li>
         <span class="when">2011–2012</span>
+        <span class="mark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M12 4h8v6h-8zM4 22h8v6H4zM20 22h8v6h-8zM16 10v6M8 22v-6h16v6"/></svg></span>
         <div><h3>Columbia University, New York</h3><p>Certificate programme in the analysis and design of information systems.</p></div>
-        <span></span>
       </li>
       <li>
         <span class="when">2013–2014</span>
+        <span class="mark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 5h24v17H4zM11 28h10M16 22v6M16 10c-2-1.500-4.500-1.500-7-1v8c2.500-.5 5-.5 7 1 2-1.500 4.500-1.500 7-1V9c-2.500-.5-5-.5-7 1zM16 10v8"/></svg></span>
         <div><h3>Averroes Foundation, New York</h3><p>Founded a non-profit that turned recycled computers into digital libraries, with textbooks for developing countries.</p></div>
-        <span></span>
+      </li>
+      <li class="turning-point">
+        <span class="when">2015</span>
+        <span class="mark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 6h24v20H4zM10 6v20M22 6v20M4 11h6M4 16h6M4 21h6M22 11h6M22 16h6M22 21h6"/></svg></span>
+        <div><h3><a href="#bitfilm-saigon">Bitfilm Festival Saigon</a></h3></div>
+      </li>
+      <li class="turning-point">
+        <span class="when">2017</span>
+        <span class="mark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M10 4h12v8a6 6 0 0 1-12 0zM10 7H5c0 5 2 7 5.500 7M22 7h5c0 5-2 7-5.500 7M16 18v6M10 28h12v-4H10z"/></svg></span>
+        <div><h3><a href="#hackathon">First place, SpeedNOLA hackathon</a></h3></div>
       </li>
       <li>
         <span class="when">2018–2020</span>
+        <span class="mark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M10 3c0 9 12 9 12 17 0 4-2 6-2 9M22 3c0 9-12 9-12 17 0 4 2 6 2 9M11 7h10M13 11h6M11 18h10M11 23h10"/></svg></span>
         <div><h3>Robotics and biotech</h3><p>Robotics at Pasadena City College: built a GPS-guided robot. CRISPR bootcamp at Genspace, Brooklyn.</p></div>
-        <span></span>
       </li>
-    </ul>
+      <li class="turning-point">
+        <span class="when">Since 2022</span>
+        <span class="mark"><img src="assets/wildgeese-logo.png" alt="" width="60" height="60" loading="lazy"></span>
+        <div><h3><a href="#wildgeese">Wildgeese, Ukraine</a></h3></div>
+      </li>
+      <li>
+        <span class="when">2024</span>
+        <span class="mark"><img src="assets/kybernetika-logo.png" alt="" width="60" height="60" loading="lazy"></span>
+        <div><h3>Kybernetika Labs, Berlin</h3><p>Started an AI and robotics education initiative for refugees at Tegel.</p></div>
+      </li>
+    </ol>
   </div>
 </section>
 

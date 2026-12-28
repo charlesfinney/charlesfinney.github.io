@@ -17,12 +17,18 @@
 
 ## Before
 
+- 1980-1984: Missouri Military Academy, Mexico, Missouri.
+- 1986-1996: Economics and philosophy, Cambridge; economics, University of Vienna.
+- 1987-1990: Amex, Vienna; import and export of medical technology and lab equipment across Central and Eastern Europe.
 - 1990-1993: UNDP Vienna, Division for Central Europe and the CIS.
 - 1993-1996: Central Asian Stock Exchange, Almaty (opened April 1995, 117 companies listed by the end of April 1996; a separate exchange from today's KASE); led the set-up team and made the first trade. Ran Kazakhstan's first international investment conference; video: https://youtu.be/BsJHKsAq1oo?t=718
 - 2007-2013: Teacher, Ready Set Learn Learning Center, South Bronx.
+- 2011-2012: Certificate programme in the analysis and design of information systems, Columbia University, New York.
 - 2013-2014: Founder, Averroes Foundation, New York; recycled computers as digital libraries.
 - 2015: Bitfilm Festival Saigon, 28 November, at Officience: a free day of eight Bitcoin films, organised by the Caravelle Bitcoin Council (founding members Charles Finney, Christopher William Day, Óskar Bragi, Jonathan Brown, Dominik Weil, Nguyễn Bảo Phương). Roger Ver attended. https://www.facebook.com/BitcoinSaigon/
 - 2017: First place, SpeedNOLA hackathon, New Orleans, for Laissez Passer, a self-sovereign identity system on Ethereum; video: https://youtu.be/5BzJRDft5RA. Then organised the Laissez Passer crypto festival there.
+- 2018-2020: Robotics at Pasadena City College; CRISPR bootcamp at Genspace, Brooklyn.
+- 2024: Started Kybernetika Labs, Berlin, an AI and robotics education initiative for refugees at Tegel.
 
 ## Contact
 
