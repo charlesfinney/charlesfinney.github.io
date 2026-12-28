@@ -124,6 +124,19 @@
   .video:hover::after, .video:focus-visible::after { background-color: #f38a70; }
   .hero .past a { color: #f3a089; }
 
+  .film { display: grid; grid-template-columns: 260px 1fr; gap: 44px; align-items: center; }
+  .film figure { margin: 0; }
+  .film .video { max-width: 260px; }
+  .film .video::after { left: auto; right: 12px; }
+  .film .video img { width: 100%; height: auto; border-radius: 12px; display: block; }
+  .film figcaption { font: 13px/1.5 var(--mono); color: var(--muted); margin-top: 10px; }
+  .film .when { font: 14px/1.6 var(--mono); color: var(--muted); margin: 0 0 6px; }
+  .film h3 { font: 400 clamp(25px, 3vw, 31px)/1.18 var(--serif); margin: 0 0 12px; }
+  .film p { max-width: 58ch; }
+  .film .btns { margin-top: 22px; }
+  .film .btn-ghost { border-color: var(--ink); color: var(--ink); }
+  .film .btn-ghost:hover { border-color: var(--accent-deep); color: var(--accent-deep); }
+
   .contact { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px 40px; max-width: 760px; }
   .contact div { padding: 12px 0; border-top: 1px solid var(--rule); }
   .contact .label { display: block; font: 13px/1.4 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
@@ -136,8 +149,8 @@
   @media (max-width: 760px) {
     .hero .grid { grid-template-columns: 1fr; gap: 28px; }
     .hero img { width: 160px; height: 160px; }
-    .cards, .contact, .milestone { grid-template-columns: 1fr; }
-    .milestone { gap: 20px; }
+    .cards, .contact, .milestone, .film { grid-template-columns: 1fr; }
+    .milestone, .film { gap: 20px; }
     .milestone img { max-width: 420px; }
     .timeline li { grid-template-columns: 1fr; gap: 6px; }
     .timeline img { width: 120px; }
@@ -151,7 +164,7 @@
 <div class="top">
   <div class="wrap">
     <a href="./">CHARLES FINNEY</a>
-    <nav><a href="#now">NOW</a><a href="#milestones">MILESTONES</a><a href="#before">BEFORE</a><a href="#contact">CONTACT</a></nav>
+    <nav><a href="#now">NOW</a><a href="#milestones">MILESTONES</a><a href="#film">FILM</a><a href="#before">BEFORE</a><a href="#contact">CONTACT</a></nav>
   </div>
 </div>
 
@@ -290,6 +303,31 @@
         <figcaption>Wildgeese in Ukraine. Opens YouTube.</figcaption>
       </figure>
     </article>
+  </div>
+</section>
+
+<section id="film">
+  <div class="wrap">
+    <p class="kicker">On film</p>
+    <h2>The Battle for Kyiv</h2>
+    <div class="film">
+      <figure>
+        <a class="video" href="https://youtu.be/Ay0WOEv9vFo?t=78" aria-label="Watch the teaser on YouTube from 1:18: The Battle for Kyiv">
+          <img src="assets/battle-for-kyiv-poster.jpg" alt="Illustrated poster: dark apartment blocks in Kyiv under searchlights, with one window lit" width="800" height="1200" loading="lazy">
+        </a>
+        <figcaption>Poster drawn for this page. Opens YouTube.</figcaption>
+      </figure>
+      <div>
+        <p class="when">2024 · Documentary by Oz Katerji · 66 minutes</p>
+        <h3>The first days of the full-scale invasion</h3>
+        <p>Oz Katerji filmed in Kyiv as Russia attacked. The film follows Ukraine's youngest member of parliament, Sviatoslav Yurash, and the volunteers who helped defend the city.</p>
+        <p>I'm featured in it. My part of the teaser starts at 1:18.</p>
+        <div class="btns">
+          <a class="btn btn-primary" href="https://youtu.be/Ay0WOEv9vFo?t=78">Watch from 1:18</a>
+          <a class="btn btn-ghost" href="https://byline.tv/battleforkyiv/">Where to see the full film</a>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 
