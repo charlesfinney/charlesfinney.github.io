@@ -116,6 +116,11 @@
   .milestone p { max-width: 62ch; }
   .milestone p:last-child { margin-bottom: 0; }
   .milestone img { width: 100%; height: auto; border-radius: 12px; display: block; }
+  .milestone figure { margin: 0; }
+  .milestone figcaption { font: 13px/1.5 var(--mono); color: var(--muted); margin-top: 10px; }
+  .video { position: relative; display: block; max-width: 420px; }
+  .video::after { content: ""; position: absolute; left: 12px; bottom: 12px; width: 52px; height: 52px; border-radius: 50%; background: var(--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Cpath d='M24 18l20 12-20 12z' fill='%231a0f0b'/%3E%3C/svg%3E"); }
+  .video:hover::after, .video:focus-visible::after { background-color: #f38a70; }
   .hero .past a { color: #f3a089; }
 
   .contact { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px 40px; max-width: 760px; }
@@ -252,9 +257,14 @@
         <p class="when">1993–1996 · Almaty</p>
         <h3>Opening the Central Asian Stock Exchange</h3>
         <p>I led the team that set up the exchange and made the first trade. It <a href="https://www.themoscowtimes.com/archive/baby-kazakh-bourse-waits-for-action">opened on 19 April 1995</a>. Shares began trading there in 1996, <a href="http://geopub.narod.ru/student/kleschov/1/15.htm">about a year before</a> they did on its rival, today's Kazakhstan Stock Exchange.</p>
-        <p>I also ran Kazakhstan's first international investment conference, with Bankers Trust, ING Barings, the privatisation agency and the central bank.</p>
+        <p>Shortly after the opening I ran Kazakhstan's first international investment conference, with Bankers Trust, ING Barings, the privatisation agency and the central bank. <a href="https://youtu.be/BsJHKsAq1oo">Watch the conference video</a>.</p>
       </div>
-      <img src="assets/almaty-1990s.jpg" alt="Charles Finney, right, speaking to a man in a suit, in a 1990s video frame from Kazakhstan" width="538" height="290" loading="lazy">
+      <figure>
+        <a class="video" href="https://youtu.be/BsJHKsAq1oo" aria-label="Watch on YouTube: Kazakhstan's first investment conference">
+          <img src="assets/almaty-1990s.jpg" alt="Charles Finney, right, speaking to a man in a suit at the conference" width="538" height="290" loading="lazy">
+        </a>
+        <figcaption>Kazakhstan's first investment conference, Almaty. Opens YouTube.</figcaption>
+      </figure>
     </article>
 
     <article class="milestone text-only" id="undp">
