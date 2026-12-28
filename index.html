@@ -7,7 +7,7 @@
 <meta name="description" content="Charles Finney. Open AI research (Ithaka), an East-West network for agent-native one-person companies (The Shanghai Circle), and medic training for Ukraine (Wildgeese). Berlin and Kyiv.">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Charles Finney">
-<meta property="og:description" content="Ithaka, The Shanghai Circle, Wildgeese. UNDP in the Yugoslav war years, Kazakhstan's stock exchange in 1996.">
+<meta property="og:description" content="Ithaka, The Shanghai Circle, Wildgeese. UNDP in the Yugoslav war years, the opening of the Central Asian Stock Exchange in Almaty in the mid-1990s.">
 <meta property="og:url" content="https://charlesfinney.github.io/">
 <meta property="og:image" content="https://charlesfinney.github.io/assets/charles-finney.jpg">
 <meta name="twitter:card" content="summary">
@@ -107,6 +107,23 @@
   .timeline p { margin: 0; }
   .timeline img { width: 150px; height: auto; border-radius: 8px; display: block; }
 
+  .milestone { display: grid; grid-template-columns: 1fr 320px; gap: 36px; padding: 36px 0; border-top: 1px solid var(--rule); align-items: center; }
+  .milestone:first-of-type { border-top: 0; padding-top: 0; }
+  .milestone:last-child { padding-bottom: 0; }
+  .milestone.text-only { grid-template-columns: 1fr; }
+  .milestone .when { font: 14px/1.6 var(--mono); color: var(--muted); margin: 0 0 6px; }
+  .milestone h3 { font: 400 clamp(25px, 3vw, 31px)/1.18 var(--serif); margin: 0 0 12px; }
+  .milestone p { max-width: 62ch; }
+  .milestone p:last-child { margin-bottom: 0; }
+  .milestone img { width: 100%; height: auto; border-radius: 12px; display: block; }
+  .milestone .media { display: grid; gap: 16px; }
+  .milestone figure { margin: 0; }
+  .milestone figcaption { font: 13px/1.5 var(--mono); color: var(--muted); margin-top: 10px; }
+  .video { position: relative; display: block; max-width: 420px; }
+  .video::after { content: ""; position: absolute; left: 12px; bottom: 12px; width: 52px; height: 52px; border-radius: 50%; background: var(--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Cpath d='M24 18l20 12-20 12z' fill='%231a0f0b'/%3E%3C/svg%3E"); }
+  .video:hover::after, .video:focus-visible::after { background-color: #f38a70; }
+  .hero .past a { color: #f3a089; }
+
   .contact { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px 40px; max-width: 760px; }
   .contact div { padding: 12px 0; border-top: 1px solid var(--rule); }
   .contact .label { display: block; font: 13px/1.4 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
@@ -119,9 +136,12 @@
   @media (max-width: 760px) {
     .hero .grid { grid-template-columns: 1fr; gap: 28px; }
     .hero img { width: 160px; height: 160px; }
-    .cards, .contact { grid-template-columns: 1fr; }
+    .cards, .contact, .milestone { grid-template-columns: 1fr; }
+    .milestone { gap: 20px; }
+    .milestone img { max-width: 420px; }
     .timeline li { grid-template-columns: 1fr; gap: 6px; }
     .timeline img { width: 120px; }
+    .top .wrap { height: auto; padding-top: 14px; padding-bottom: 14px; flex-wrap: wrap; gap: 10px 16px; }
     .top nav { gap: 14px; }
   }
 </style>
@@ -131,7 +151,7 @@
 <div class="top">
   <div class="wrap">
     <a href="./">CHARLES FINNEY</a>
-    <nav><a href="#now">NOW</a><a href="#before">BEFORE</a><a href="#contact">CONTACT</a></nav>
+    <nav><a href="#now">NOW</a><a href="#milestones">MILESTONES</a><a href="#before">BEFORE</a><a href="#contact">CONTACT</a></nav>
   </div>
 </div>
 
@@ -142,7 +162,7 @@
       <p class="eyebrow">Berlin · Kyiv</p>
       <h1>Charles Finney</h1>
       <p class="sub"><b>In short:</b> I research whether AI agents can find their own tools (Ithaka), and I'm building a network for the one-person companies they make possible (The Shanghai Circle). Since 2022 I've also been CTO and co-founder of Wildgeese, training medics for Ukraine's front lines.</p>
-      <p class="past">Before that: UNDP in the Yugoslav war years, and Kazakhstan's first stock exchange in 1996.</p>
+      <p class="past">Before that: UNDP in the Yugoslav war years, the opening of the Central Asian Stock Exchange in Almaty in the mid-1990s, and first place at the SpeedNOLA hackathon in 2017. <a href="#milestones">See the milestones</a></p>
       <div class="btns">
         <a class="btn btn-primary" href="https://charlesfinney.github.io/ithaka/">Ithaka</a>
         <a class="btn btn-ghost" href="https://charlesfinney.github.io/shanghai-circle/">The Shanghai Circle</a>
@@ -164,7 +184,7 @@
       <p>Give a model a budget it has to live on. It strays into distant fields hunting analogies, comes home only with tools that pass a check, then stacks them on problems deeper than any it has seen. Does it still collapse with depth?</p>
       <p>One week, $100 of inference, three open models on equal dollars. Every result goes public, failures too.</p>
       <div class="btns">
-        <a class="btn btn-primary" href="https://charlesfinney.github.io/ithaka/">Read the plan</a>
+        <a class="btn btn-primary" href="https://charlesfinney.github.io/ithaka/#question">Read the plan</a>
         <a class="btn btn-ghost" href="https://github.com/charlesfinney/ithaka">Code and results</a>
       </div>
     </div>
@@ -174,7 +194,7 @@
         <img src="assets/shanghai-circle.jpg" alt="Shanghai Circle roundel" loading="lazy">
         <div>
           <h3><a href="https://charlesfinney.github.io/shanghai-circle/">The Shanghai Circle :: Laxenburg Protocol</a></h3>
-          <p class="role">Edition 001 · Berlin 2027</p>
+          <p class="role"><a href="https://charlesfinney.github.io/shanghai-circle/berlin/">Edition 001 · Berlin 2027</a></p>
           <p>An East-West network for agent-native one-person companies.</p>
         </div>
       </div>
@@ -209,20 +229,79 @@
   </div>
 </section>
 
+<section id="milestones">
+  <div class="wrap">
+    <p class="kicker">Milestones</p>
+    <h2>Four turning points</h2>
+
+    <article class="milestone text-only" id="undp">
+      <div>
+        <p class="when">1990–1993 · Vienna</p>
+        <h3>UNDP, as the old economies came apart</h3>
+        <p>I was the youngest consultant in the Division for Central Europe and the CIS, through the Yugoslav war years. I worked on privatisation and entrepreneurship with the officials who were turning post-communist states into market economies.</p>
+      </div>
+    </article>
+
+    <article class="milestone" id="stock-exchange">
+      <div>
+        <p class="when">1993–1996 · Almaty</p>
+        <h3>Opening the Central Asian Stock Exchange</h3>
+        <p>I led the team that set up the exchange and made the first trade. The doors <a href="https://www.themoscowtimes.com/archive/baby-kazakh-bourse-waits-for-action">opened in April 1995</a>, and 1996 was the breakthrough: by the end of April, <a href="https://ustr.gov/sites/default/files/WTACCKAZ3.pdf">117 companies were listed</a>. Shares traded there <a href="http://geopub.narod.ru/student/kleschov/1/15.htm">about a year before</a> they did on its rival, today's Kazakhstan Stock Exchange.</p>
+        <p>Shortly after the opening I ran Kazakhstan's first international investment conference, with Bankers Trust, ING Barings, the privatisation agency and the central bank. <a href="https://youtu.be/BsJHKsAq1oo?t=718">Watch my interview at the conference</a>.</p>
+      </div>
+      <figure>
+        <a class="video" href="https://youtu.be/BsJHKsAq1oo?t=718" aria-label="Watch the interview on YouTube: Kazakhstan's first investment conference">
+          <img src="assets/almaty-1990s.jpg" alt="Charles Finney, right, speaking to a man in a suit at the conference" width="538" height="290" loading="lazy">
+        </a>
+        <figcaption>Kazakhstan's first investment conference, Almaty. Opens YouTube.</figcaption>
+      </figure>
+    </article>
+
+    <article class="milestone" id="hackathon">
+      <div>
+        <p class="when">2017 · New Orleans</p>
+        <h3>First place, SpeedNOLA hackathon</h3>
+        <p>We won with Laissez Passer, a self-sovereign identity system on Ethereum. <a href="https://youtu.be/5BzJRDft5RA">Watch the hackathon video</a>.</p>
+        <p>I then organised a festival of crypto, art and research <a href="https://laissez-passer.github.io/laissez-passer.org/">under the same name</a>, in New Orleans in May 2018.</p>
+      </div>
+      <div class="media">
+        <figure>
+          <a class="video" href="https://youtu.be/5BzJRDft5RA" aria-label="Watch on YouTube: SpeedNOLA hackathon winner, 2017">
+            <img src="assets/speednola-video.jpg" alt="Charles Finney, left, presenting at the SpeedNOLA hackathon with a colleague" width="960" height="540" loading="lazy">
+          </a>
+          <figcaption>SpeedNOLA hackathon, 2017. Opens YouTube.</figcaption>
+        </figure>
+        <img src="assets/speednola-first-prize.jpg" alt="Charles Finney, right, with two others at the SpeedNOLA hackathon" width="900" height="675" loading="lazy">
+      </div>
+    </article>
+
+    <article class="milestone" id="wildgeese">
+      <div>
+        <p class="when">Since 2022 · Ukraine</p>
+        <h3>Wildgeese: medics for the front lines</h3>
+        <p>I co-founded Wildgeese International Medical Squadron and serve as its CTO. The group began at the start of the full-scale invasion. It evacuated civilians, orphans among them, from besieged cities, trained civilians as medics and delivered medical aid.</p>
+        <p>Its Refugium project plans a Ukrainian aid and training centre: shelter, medical and psychological care, vocational training and a hub for front-line supplies.</p>
+        <p><a href="https://youtu.be/oaAVu36te2c">Watch the Wildgeese video</a> · <a href="https://www.wildgeese-rescue.org/?page_id=69">What we do</a> · <a href="https://www.wildgeese-rescue.org/?page_id=86">Missions</a> · <a href="https://www.wildgeese-rescue.org/">Wildgeese site</a> (German)</p>
+      </div>
+      <figure>
+        <a class="video" href="https://youtu.be/oaAVu36te2c" aria-label="Watch on YouTube: Wildgeese rescue">
+          <img src="assets/wildgeese-video.jpg" alt="A man bends down to a child beside a wooden fence. The child's face is blurred." width="480" height="260" loading="lazy">
+        </a>
+        <figcaption>Wildgeese in Ukraine. Opens YouTube.</figcaption>
+      </figure>
+    </article>
+  </div>
+</section>
+
 <section id="before">
   <div class="wrap">
     <p class="kicker">Before</p>
-    <h2>How I got here</h2>
+    <h2>Between the milestones</h2>
     <ul class="timeline">
       <li>
-        <span class="when">1990–1993</span>
-        <div><h3>UNDP, Vienna</h3><p>Youngest consultant in the Division for Central Europe and the CIS, through the Yugoslav war years. Worked with the officials privatising post-communist economies.</p></div>
+        <span class="when">1986–1996</span>
+        <div><h3>Economics, Cambridge and Vienna</h3><p>Economics and philosophy at Cambridge, then economics at the University of Vienna.</p></div>
         <span></span>
-      </li>
-      <li>
-        <span class="when">1993–1996</span>
-        <div><h3>Kazakhstan Stock Exchange</h3><p>Led the team that set it up and made the first trade. Ran Kazakhstan's first international investment conference, with Bankers Trust, ING Barings, the privatisation agency and the central bank.</p></div>
-        <img src="assets/kazakhstan-1990s.png" alt="Charles Finney in Kazakhstan, mid-1990s" width="231" height="143" loading="lazy">
       </li>
       <li>
         <span class="when">2007–2013</span>
@@ -230,9 +309,19 @@
         <span></span>
       </li>
       <li>
-        <span class="when">2017–2018</span>
-        <div><h3>SpeedNOLA hackathon, New Orleans</h3><p>First place for a blockchain ID system. Then organised the <a href="https://laissez-passer.github.io/laissez-passer.org/">Laissez Passer</a> crypto festival in New Orleans.</p></div>
-        <img src="assets/speednola-2017.png" alt="Charles Finney presenting at SpeedNOLA, 2017" width="220" height="144" loading="lazy">
+        <span class="when">2011–2012</span>
+        <div><h3>Columbia University, New York</h3><p>Certificate programme in the analysis and design of information systems.</p></div>
+        <span></span>
+      </li>
+      <li>
+        <span class="when">2013–2014</span>
+        <div><h3>Averroes Foundation, New York</h3><p>Founded a non-profit that turned recycled computers into digital libraries, with textbooks for developing countries.</p></div>
+        <span></span>
+      </li>
+      <li>
+        <span class="when">2015</span>
+        <div><h3>Bitfilm Festival, Saigon</h3><p>Organised a free day of films about Bitcoin, on 28 November.</p></div>
+        <img src="assets/bitfilm-saigon-2015.jpg" alt="Poster for the Bitfilm Festival, Saigon, 28 November" width="368" height="548" loading="lazy" style="width:110px">
       </li>
       <li>
         <span class="when">2018–2020</span>

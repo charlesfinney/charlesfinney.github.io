@@ -5,8 +5,8 @@
 ## Now
 
 - [Ithaka](https://charlesfinney.github.io/ithaka/): open AI research with Nathanael J. Bocker. A model gets a budget it has to live on, strays into distant fields for analogies, keeps only tools that pass a check, and is tested on problems deeper than any it has seen. Every result public, failures too. Code: https://github.com/charlesfinney/ithaka
-- [The Shanghai Circle :: Laxenburg Protocol](https://charlesfinney.github.io/shanghai-circle/): East-West network for agent-native one-person companies. Edition 001, Berlin 2027.
-- [Wildgeese International Medical Squadron](https://www.wildgeese-rescue.org/): CTO and co-founder since 2022. First aid and combat medic training in Ukraine; aid to the front lines.
+- [The Shanghai Circle :: Laxenburg Protocol](https://charlesfinney.github.io/shanghai-circle/): East-West network for agent-native one-person companies. Edition 001, Berlin 2027: https://charlesfinney.github.io/shanghai-circle/berlin/
+- [Wildgeese International Medical Squadron](https://www.wildgeese-rescue.org/): CTO and co-founder since 2022. First aid and combat medic training in Ukraine; aid to the front lines. Video: https://youtu.be/oaAVu36te2c
 - Peacewell Fund: Managing Partner, Wild Geese programme.
 - Orbis Tertius Labs.
 - [Vita AI Concierge](https://charlesfinney.github.io/vitam-ki-box/): a private AI in a case, no cloud, no subscription. Draft site.
@@ -14,8 +14,11 @@
 ## Before
 
 - 1990-1993: UNDP Vienna, Division for Central Europe and the CIS.
-- 1993-1996: Kazakhstan Stock Exchange; led the set-up team and made the first trade.
-- 2017: First place, SpeedNOLA hackathon, New Orleans. Then organised the Laissez Passer crypto festival there.
+- 1993-1996: Central Asian Stock Exchange, Almaty (opened April 1995, 117 companies listed by the end of April 1996; a separate exchange from today's KASE); led the set-up team and made the first trade. Ran Kazakhstan's first international investment conference; video: https://youtu.be/BsJHKsAq1oo?t=718
+- 2007-2013: Teacher, Ready Set Learn Learning Center, South Bronx.
+- 2013-2014: Founder, Averroes Foundation, New York; recycled computers as digital libraries.
+- 2015: Organiser, Bitfilm Festival, Saigon.
+- 2017: First place, SpeedNOLA hackathon, New Orleans, for Laissez Passer, a self-sovereign identity system on Ethereum; video: https://youtu.be/5BzJRDft5RA. Then organised the Laissez Passer crypto festival there.
 
 ## Contact
 
