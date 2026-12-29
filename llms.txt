@@ -6,10 +6,11 @@
 
 - [Ithaka](https://charlesfinney.github.io/ithaka/): open AI research with Nathanael J. Bocker. A model gets a budget it has to live on, strays into distant fields for analogies, keeps only tools that pass a check, and is tested on problems deeper than any it has seen. Every result public, failures too. Code: https://github.com/charlesfinney/ithaka
 - [Old Saws, New Proofs](https://charlesfinney.github.io/old-saws-new-proofs/): open research with Nathanael J. Bocker. Tests whether the way a person moves between ideas leaves a signature, called a geometric soulprint. Checked on simulated people only so far. Code: https://github.com/charlesfinney/old-saws-new-proofs
+- [Dopamine Hacking](https://charlesfinney.github.io/ithaka/dopamine-hacking/): Ithaka demo for the Dr. J x Lyber holiday hackathon. An AI with a dopamine signal hunts for hidden rules; so far it ties with the same AI without the signal. Game: https://charlesfinney.github.io/ithaka/dopamine-hacking/beat-the-dopamine/
 - [The Shanghai Circle](https://charlesfinney.github.io/shanghai-circle/): a think tank and platform for the agentic economy; connects one-person companies in China, DUNAs in America and small firms in Europe. First gathering, Berlin 2027: https://charlesfinney.github.io/shanghai-circle/berlin/
-- [Wildgeese International Medical Squadron](https://www.wildgeese-rescue.org/): CTO and co-founder since 2022. First aid and combat medic training in Ukraine; aid to the front lines. Video: https://youtu.be/oaAVu36te2c
+- [Wildgeese International Medical Squadron](https://www.wildgeese-rescue.org/): CTO and co-founder since 2022. First aid and combat medic training in Ukraine; aid to the front lines. One goal: help expat volunteers and bright, high-agency Ukrainians find a place to serve honourably. Video: https://youtu.be/oaAVu36te2c
 - Peacewell Fund: Managing Partner, Wild Geese programme.
-- Orbis Tertius Labs.
+- Orbis Tertius Labs: the lab behind Ithaka and Old Saws, New Proofs. Builds the smallest test that could sink an idea and publishes the result, failures too.
 - [Vita AI Concierge](https://charlesfinney.github.io/vitam-ki-box/): a private AI in a case, no cloud, no subscription. Draft site.
 
 ## On film

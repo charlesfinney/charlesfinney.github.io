@@ -94,9 +94,16 @@
 
   .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
   .card { background: var(--card); border: 1px solid var(--rule); border-radius: 14px; padding: 24px; display: flex; gap: 18px; align-items: flex-start; }
-  .card img { width: 64px; height: 64px; object-fit: contain; flex: none; border-radius: 10px; background: #fff; }
+  .seal { width: 72px; height: 72px; flex: none; display: block; border-radius: 50%; background: #fff; }
+  /* The wings reach past the ring, so the file is larger. The ring itself measures 72px like the others. */
+  .seal-winged { width: 84.4px; height: 84.4px; margin: -6.2px; border-radius: 0; background: none; }
+  .card-wide { grid-column: 1 / -1; }
   .card .role { font: 13px/1.4 var(--mono); color: var(--muted); margin: 0 0 8px; letter-spacing: .03em; }
-  .card .slogan { font-style: italic; color: #1c3f1b; }
+  .card .slogan { font-style: italic; color: #1c3f1b; margin: 0 0 8px; }
+  .feature .slogan { font: italic 400 20px/1.4 var(--serif); color: #fff; }
+  .feature .head { display: flex; gap: 20px; align-items: center; margin-bottom: 16px; }
+  .feature .head h3, .feature .head .who { margin-bottom: 4px; }
+  .feature .head .slogan { margin: 0; }
   .card p:last-child { margin-bottom: 0; }
 
   .timeline { list-style: none; padding: 0; margin: 0; }
@@ -192,8 +199,14 @@
     <h2>What I'm working on</h2>
 
     <div class="feature">
-      <p class="who">Open research · with <a href="https://x.com/TheRevEngineer1">Nathanael J. Bocker</a></p>
-      <h3>Ithaka</h3>
+      <div class="head">
+        <img class="seal" src="assets/ithaka-seal.svg" alt="Ithaka seal: a ship under sail" width="72" height="72">
+        <div>
+          <p class="who">Open research · with <a href="https://x.com/TheRevEngineer1">Nathanael J. Bocker</a></p>
+          <h3>Ithaka</h3>
+          <p class="slogan">a machine that wants to know</p>
+        </div>
+      </div>
       <p>Give a model a budget it has to live on. It strays into distant fields hunting analogies, comes home only with tools that pass a check, then stacks them on problems deeper than any it has seen. Does it still collapse with depth?</p>
       <p>One week, $100 of inference, three open models on equal dollars. Every result goes public, failures too.</p>
       <div class="btns">
@@ -204,47 +217,65 @@
 
     <div class="cards">
       <div class="card">
+        <img class="seal" src="assets/old-saws-seal.svg" alt="Old Saws, New Proofs seal: a saw blade around a check mark" width="72" height="72" loading="lazy">
         <div>
           <h3><a href="https://charlesfinney.github.io/old-saws-new-proofs/">Old Saws, New Proofs</a></h3>
           <p class="role">Open research · with Nathanael J. Bocker</p>
+          <p class="slogan">great minds think alike? prove it</p>
           <p>Does the way you move between ideas leave a signature? We built the test and checked it on simulated people. Real people come next.</p>
         </div>
       </div>
       <div class="card">
-        <img src="assets/shanghai-circle.jpg" alt="Shanghai Circle roundel" loading="lazy">
+        <img class="seal" src="assets/dopamine-seal.svg" alt="Dopamine Hacking seal: the dopamine molecule" width="72" height="72" loading="lazy">
+        <div>
+          <h3><a href="https://charlesfinney.github.io/ithaka/dopamine-hacking/">Dopamine Hacking</a></h3>
+          <p class="role">Ithaka demo · Dr. J x Lyber holiday hackathon</p>
+          <p class="slogan">can you beat the dopamine?</p>
+          <p>We gave an AI a dopamine signal and sent it hunting for hidden rules. So far it's a tie: the same AI does about as well without it. <a href="https://charlesfinney.github.io/ithaka/dopamine-hacking/beat-the-dopamine/">Play against it</a>.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img class="seal seal-winged" src="assets/shanghai-circle-seal.png" alt="Shanghai Circle roundel" width="72" height="72" loading="lazy">
         <div>
           <h3><a href="https://charlesfinney.github.io/shanghai-circle/">The Shanghai Circle</a></h3>
           <p class="role"><a href="https://charlesfinney.github.io/shanghai-circle/berlin/">First gathering · Berlin 2027</a></p>
+          <p class="slogan">they pick sides, we build the bridge</p>
           <p>A think tank and platform for the agentic economy. It connects one-person companies in China, DUNAs in America and small firms in Europe.</p>
         </div>
       </div>
       <div class="card">
-        <img src="assets/wildgeese-logo.png" alt="Wildgeese crest: a flying goose inside a buckled belt" loading="lazy">
+        <img class="seal" src="assets/wildgeese-logo.png" alt="Wildgeese crest: a flying goose inside a buckled belt" width="72" height="72" loading="lazy">
         <div>
           <h3><a href="https://www.wildgeese-rescue.org/">Wildgeese International Medical Squadron</a></h3>
           <p class="role">CTO and co-founder · since 2022</p>
-          <p>First aid and combat medic training in Ukraine, and aid delivered to the front lines.</p>
+          <p class="slogan">no goose left behind</p>
+          <p>First aid and combat medic training in Ukraine, and aid delivered to the front lines. One of our goals: help expat volunteers and bright, high-agency Ukrainians find a place to serve honourably.</p>
         </div>
       </div>
       <div class="card">
-        <img src="assets/peacewell-logo.png" alt="Peacewell logo: three bees around a hexagon" loading="lazy">
+        <img class="seal" src="assets/peacewell-crest.png" alt="Peacewell crest: three hollyhock leaves in a circle" width="72" height="72" loading="lazy">
         <div>
           <h3>Peacewell Fund</h3>
           <p class="role">Managing Partner · Wild Geese programme</p>
+          <p class="slogan">civilizational infrastructure for the next era</p>
         </div>
       </div>
       <div class="card">
-        <img src="assets/orbis-tertius-seal.svg" alt="Orbis Tertius Labs seal: three interlocking rings" loading="lazy">
-        <div>
-          <h3>Orbis Tertius Labs</h3>
-          <p class="slogan">everything real was made up first</p>
-        </div>
-      </div>
-      <div class="card">
+        <img class="seal" src="assets/vita-seal.svg" alt="Vita AI Concierge seal: a closed carrying case" width="72" height="72" loading="lazy">
         <div>
           <h3><a href="https://charlesfinney.github.io/vitam-ki-box/">Vita AI Concierge</a></h3>
           <p class="role">Draft site · for the team and early investors</p>
+          <p class="slogan">open the lid, get to work</p>
           <p>A private AI in a case. No cloud, no subscription.</p>
+        </div>
+      </div>
+      <div class="card card-wide">
+        <img class="seal" src="assets/orbis-tertius-seal.svg" alt="Orbis Tertius Labs seal: three interlocking rings" width="72" height="72" loading="lazy">
+        <div>
+          <h3>Orbis Tertius Labs</h3>
+          <p class="role">The lab behind Ithaka and Old Saws, New Proofs</p>
+          <p class="slogan">everything real was made up first</p>
+          <p>We take an idea that sounds made up and build the smallest test that could sink it. Then we publish what happened, failures too. The name comes from <a href="https://en.wikipedia.org/wiki/Tl%C3%B6n,_Uqbar,_Orbis_Tertius">a story by Borges</a>, in which an invented world slowly becomes the real one.</p>
         </div>
       </div>
     </div>
