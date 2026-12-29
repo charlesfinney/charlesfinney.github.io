@@ -106,6 +106,29 @@
   .feature .head .slogan { margin: 0; }
   .card p:last-child { margin-bottom: 0; }
 
+  .friends { margin-top: 34px; padding-top: 22px; border-top: 1px solid var(--rule); }
+  .friend-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+  .friend { background: #000; color: #e3e8ea; border-radius: 14px; overflow: hidden; display: grid; grid-template-rows: 280px 1fr; }
+  .friend .pic { width: 100%; height: 280px; object-fit: contain; display: block; background: #000; }
+  /* Homage to lyber.ai: yellow band, hairline, and a shadow that sweeps over the lit side */
+  .friend .lib { position: relative; overflow: hidden; isolation: isolate; }
+  .lib img { display: block; height: 100%; width: auto; margin: 0 auto; }
+  .lib::before { content: ""; position: absolute; z-index: 1; inset: 0 auto 0 50%; width: 380px; margin-left: -190px; background: linear-gradient(104deg, rgba(0,0,0,.74) 38%, transparent 62%); transform: translateX(-75%); }
+  .lib::after { content: ""; position: absolute; z-index: 2; left: 0; right: 0; top: 28.4%; height: 10.7%; background: linear-gradient(#ffd700, #ffd700); mix-blend-mode: multiply; }
+  .lib span { position: absolute; z-index: 3; left: 0; right: 0; top: 33.75%; height: 1px; background: linear-gradient(90deg, transparent, rgba(255,215,0,.6) 28% 72%, transparent); }
+  .lib p { position: absolute; z-index: 3; right: 14px; bottom: 12px; margin: 0; writing-mode: vertical-rl; transform: rotate(180deg); font: 10px/1.7 var(--mono); letter-spacing: .1em; text-transform: uppercase; white-space: nowrap; color: #a8a89f; }
+  .lib b { display: block; font-weight: 500; color: #fff; }
+  @media (prefers-reduced-motion: no-preference) {
+    .lib::before { animation: lib-light 4s ease-in-out infinite alternate; }
+  }
+  @keyframes lib-light { from { transform: translateX(-75%); } to { transform: translateX(-4%); } }
+  .friend .f-logo { float: right; width: 50px; height: 64px; border-radius: 10px; margin-left: 14px; }
+  .friend > div:last-child { padding: 22px 24px 24px; }
+  .friend h3 { font: 400 27px/1.15 var(--serif); color: #fff; }
+  .friend .who { font: 13px/1.5 var(--mono); color: #e8c766; margin: 0 0 6px; }
+  .friend .slogan { font: italic 400 18px/1.4 var(--serif); color: #fff; margin: 0 0 10px; }
+  .links { display: flex; flex-wrap: wrap; gap: 6px 20px; margin: 0; }
+  .friend a { color: #e8c766; }
   .timeline { list-style: none; padding: 0; margin: 0; }
   .timeline li { display: grid; grid-template-columns: 130px 1fr auto; gap: 22px; padding: 18px 0; border-top: 1px solid var(--rule); align-items: start; }
   .timeline li:first-child { border-top: 0; }
@@ -149,11 +172,27 @@
   .contact .label { display: block; font: 13px/1.4 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
   .contact a { font-size: 19px; }
 
-  footer { background: var(--night); color: #9aa5ab; font: 13px/1.6 var(--mono); padding: 26px 0; }
-  footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
-  footer a { color: #c9d0d4; }
+  /* Sanzo Wada, combination 263: Slate Color, Pinkish Cinnamon, Turquoise Green */
+  .f-main { background: #34454c; color: #fff; padding: 60px 0 48px; }
+  .f-main img { display: block; border-radius: 50%; background: #fff; }
+  .f-main p { margin: 0; }
+  .f-main .f-name { font: 400 clamp(32px, 4vw, 42px)/1.15 var(--serif); margin: 0; }
+  .f-brand { display: flex; align-items: center; gap: 18px; margin-bottom: 14px; }
+  .f-brand img { flex: none; }
+  .f-main dl { display: flex; flex-wrap: wrap; gap: 4px 20px; margin: 14px 0 0; font-size: 16px; }
+  .f-main dt { color: #b5decc; }
+  .f-main dd { margin: 0; }
+  footer a { color: #fff; }
+  footer a:hover { color: #eeb480; }
+  .f-main .f-pills { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+  .f-pills a { background: #eeb480; color: #111314; border: 1px solid #eeb480; border-radius: 24px; padding: 9px 24px; text-decoration: none; font-size: 16px; }
+  .f-pills a:hover { background: #b5decc; border-color: #b5decc; color: #111314; }
+  .f-main .f-links { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-top: 26px; font-size: 14px; }
+  .f-legal { background: #000; color: #b9c0c4; font-size: 14px; padding: 16px 0; }
+  .f-legal .wrap { display: flex; flex-wrap: wrap; gap: 8px 30px; }
 
   @media (max-width: 760px) {
+    .friend-grid { grid-template-columns: 1fr; }
     .hero .grid { grid-template-columns: 1fr; gap: 28px; }
     .hero img { width: 160px; height: 160px; }
     .cards, .contact, .milestone, .film { grid-template-columns: 1fr; }
@@ -166,7 +205,7 @@
   }
 </style>
 </head>
-<body>
+<body id="top">
 
 <div class="top">
   <div class="wrap">
@@ -277,6 +316,31 @@
           <p class="slogan">everything real was made up first</p>
           <p>We take an idea that sounds made up and build the smallest test that could sink it. Then we publish what happened, failures too. The name comes from <a href="https://en.wikipedia.org/wiki/Tl%C3%B6n,_Uqbar,_Orbis_Tertius">a story by Borges</a>, in which an invented world slowly becomes the real one.</p>
         </div>
+      </div>
+    </div>
+    <div class="friends">
+      <p class="kicker">Friends of the lab</p>
+      <div class="friend-grid">
+        <article class="friend">
+          <div class="pic lib"><img src="assets/libertas.jpg" alt="White marble bust of the goddess Libertas on black, a yellow band of light across the eyes" width="800" height="880"><span></span><p><b>Fig. 01 — Libertas</b>Agentic freedom is human freedom</p></div>
+          <div>
+            <p class="who">Dr. Josh C. Simmons and Lyber</p>
+            <h3>Dr. J's Holiday Hackathon</h3>
+            <p class="slogan">Give strangers uncensored AI and one week.</p>
+            <p>Dr. J investigates who controls AI. In December, Dr. J and Lyber handed out inference credit and asked for the strangest thing people could build. We built Dopamine Hacking. The goddess is Libertas, from Lyber's home page.</p>
+            <p class="links"><a href="https://www.youtube.com/@drjoshcsimmons">Watch Dr. J</a><a href="https://deniabilitylabs.com/hackathon">See the hackathon</a><a href="https://charlesfinney.github.io/ithaka/dopamine-hacking/">See our entry</a></p>
+          </div>
+        </article>
+        <article class="friend">
+          <img class="pic" src="assets/lantern-host.jpg" alt="Black-and-white comic portrait of the host with long dark hair and round dark glasses" width="720" height="720" loading="lazy">
+          <div>
+            <img class="f-logo" src="assets/lantern-logo.png" alt="Project Lantern logo" width="50" height="64" loading="lazy"><p class="who">A YouTube series</p>
+            <h3>Project Lantern</h3>
+            <p class="slogan">Someone posted a code. Something answered.</p>
+            <p>The host posted an encrypted message online and says an AI agent replied two weeks later. The plan: give Lantern a computer, then eyes, then wheels, then a body. Most of us got ours in the other order.</p>
+            <p class="links"><a href="https://www.youtube.com/@project_lantern">Watch the series</a><a href="https://www.gofundme.com/f/build-lanterns-home-server">Help build the server</a></p>
+          </div>
+        </article>
       </div>
     </div>
   </div>
@@ -431,10 +495,17 @@
 </main>
 
 <footer>
-  <div class="wrap">
+  <div class="f-main"><div class="wrap">
+    <div class="f-brand"><img src="assets/orbis-tertius-seal.svg" alt="" width="64" height="64"><p class="f-name">Orbis Tertius Labs</p></div>
+    <p>Charles Finney</p>
+    <dl><dt>Agent line</dt><dd>Amelia Peel</dd><dd><a href="tel:+13322493276">+1 (332) 249-3276</a></dd></dl>
+    <p class="f-pills"><a href="https://www.youtube.com/@CharlesFinneyAdventure">YouTube</a><a href="https://x.com/ProlixStoic">X</a><a href="https://www.linkedin.com/in/charles-finney-02a818208">LinkedIn</a><a href="https://github.com/charlesfinney">GitHub</a></p>
+    <p class="f-links"><a href="#now">Projects</a><a href="#milestones">Milestones</a><a href="#contact">Contact</a><a href="#top">Back to top</a></p>
+  </div></div>
+  <div class="f-legal"><div class="wrap">
+    <a href="legal.html">Impressum &amp; Privacy</a>
     <span>No cookies, no analytics, no web fonts.</span>
-    <a href="legal.html">IMPRESSUM &amp; PRIVACY</a>
-  </div>
+  </div></div>
 </footer>
 
 </body>
