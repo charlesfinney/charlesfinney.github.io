@@ -4,7 +4,7 @@
 
 ## Now
 
-- [Ithaka](https://charlesfinney.github.io/ithaka/): open AI research with Nathanael J. Bocker. A model gets a budget it has to live on, strays into distant fields for analogies, keeps only tools that pass a check, and is tested on problems deeper than any it has seen. Every result public, failures too. Code: https://github.com/charlesfinney/ithaka
+- [Ithaka](https://charlesfinney.github.io/ithaka/): open AI research with Nathanael J. Bocker. Ithaka gives AI four brain signals: dopamine to learn, norepinephrine to try something new, serotonin for patience, and stress to know when to stop. We publish every result, failures too. Code: https://github.com/charlesfinney/ithaka
 - [Old Saws, New Proofs](https://charlesfinney.github.io/old-saws-new-proofs/): open research with Nathanael J. Bocker. Tests whether the way a person moves between ideas leaves a signature, called a geometric soulprint. Checked on simulated people only so far. Code: https://github.com/charlesfinney/old-saws-new-proofs
 - [Dopamine Hacking](https://charlesfinney.github.io/ithaka/dopamine-hacking/): Ithaka demo for the Dr. J x Lyber holiday hackathon. An AI with a dopamine signal hunts for hidden rules; so far it ties with the same AI without the signal. Game: https://charlesfinney.github.io/ithaka/dopamine-hacking/beat-the-dopamine/
 - [The Shanghai Circle](https://charlesfinney.github.io/shanghai-circle/): a think tank and platform for the agentic economy; connects one-person companies in China, DUNAs in America and small firms in Europe. First gathering, Berlin 2027: https://charlesfinney.github.io/shanghai-circle/berlin/
